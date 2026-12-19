@@ -1,6 +1,6 @@
 # Box V2 Patch
 
-**Official Offline Update Patch for Ghost Toolbox**
+**Official Offline Update Patch for Boxed**
 
 This repository provides offline update patches for Ghost Toolbox, allowing users to manually update their installation when the built-in updater fails or cannot access the update servers.
 
