@@ -9,7 +9,7 @@ This repository provides offline update patches for Ghost Toolbox, allowing user
 - Offline update packages.
 - Manual update support.
 - Alternative update method when automatic updates fail.
-- Compatible with supported Ghost Toolbox versions.
+- Compatible with supported Box versions.
 
 ## Download
 
