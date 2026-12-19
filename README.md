@@ -1,4 +1,4 @@
-# Ghost Toolbox V2 Patch
+# Box V2 Patch
 
 **Official Offline Update Patch for Ghost Toolbox**
 
@@ -35,5 +35,5 @@ If you encounter any issues during installation or updating, report them through
 
 ---
 
-**Ghost Toolbox**  
+**Box**  
 Official update patches and distribution repository.
